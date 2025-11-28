@@ -2,8 +2,6 @@
 
 A modern, interactive web application designed for visualizing and managing datacenter infrastructure. This tool provides a visual interface for organizing server racks, managing devices, and documenting network configurations with a premium, glassmorphism-inspired UI.
 
-![Datacenter UI](public/screenshot.png)
-
 ## Features
 
 ### 🖥️ Interactive Visualization
@@ -41,12 +39,12 @@ A modern, interactive web application designed for visualizing and managing data
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/datacenter-manager.git
+   git clone https://github.com/mdzk/datacenter.git
    ```
 
 2. Navigate to the project directory:
    ```bash
-   cd datacenter-manager
+   cd datacenter
    ```
 
 3. Install dependencies:
